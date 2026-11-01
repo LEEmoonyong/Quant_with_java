@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude/worktrees/
+node_modules/
+dist/
+*.log
+*.zip
+target/
+# run/ keeps only the launch scripts
+run/*
+!run/run.cmd
+!run/run.sh

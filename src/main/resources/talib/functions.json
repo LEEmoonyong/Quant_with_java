@@ -1,0 +1,3300 @@
+[
+ {
+  "name": "ACCBANDS",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "가속 밴드",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 20,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "upperband",
+   "middleband",
+   "lowerband"
+  ],
+  "integerOutput": false,
+  "lookback": 19
+ },
+ {
+  "name": "ACOS",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "ACOS",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "AD",
+  "group": "Volume Indicators",
+  "groupKo": "거래량",
+  "labelKo": "누적분포",
+  "inputs": [
+   "high",
+   "low",
+   "close",
+   "volume"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "ADD",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "ADD",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "ADOSC",
+  "group": "Volume Indicators",
+  "groupKo": "거래량",
+  "labelKo": "차이킨 오실레이터",
+  "inputs": [
+   "high",
+   "low",
+   "close",
+   "volume"
+  ],
+  "params": [
+   {
+    "name": "fastperiod",
+    "default": 3,
+    "type": "int"
+   },
+   {
+    "name": "slowperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 9
+ },
+ {
+  "name": "ADX",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "ADX",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 27
+ },
+ {
+  "name": "ADXR",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "ADX 평활",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 40
+ },
+ {
+  "name": "APO",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "가격 오실레이터 (절대)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastperiod",
+    "default": 12,
+    "type": "int"
+   },
+   {
+    "name": "slowperiod",
+    "default": 26,
+    "type": "int"
+   },
+   {
+    "name": "matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 25
+ },
+ {
+  "name": "AROON",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "아룬",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "aroondown",
+   "aroonup"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "AROONOSC",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "아룬 오실레이터",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "ASIN",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "ASIN",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "ATAN",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "ATAN",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "ATR",
+  "group": "Volatility Indicators",
+  "groupKo": "변동성",
+  "labelKo": "ATR",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "AVGDEV",
+  "group": "Price Transform",
+  "groupKo": "가격변환",
+  "labelKo": "평균편차",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "AVGPRICE",
+  "group": "Price Transform",
+  "groupKo": "가격변환",
+  "labelKo": "평균가",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "BBANDS",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "볼린저 밴드",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "nbdevup",
+    "default": 2.0,
+    "type": "float"
+   },
+   {
+    "name": "nbdevdn",
+    "default": 2.0,
+    "type": "float"
+   },
+   {
+    "name": "matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "upperband",
+   "middleband",
+   "lowerband"
+  ],
+  "integerOutput": false,
+  "lookback": 4
+ },
+ {
+  "name": "BETA",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "베타",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 5,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 5
+ },
+ {
+  "name": "BOP",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "세력균형",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "CCI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "CCI",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "CDL2CROWS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL2CROWS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDL3BLACKCROWS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3BLACKCROWS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 13
+ },
+ {
+  "name": "CDL3INSIDE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3INSIDE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDL3LINESTRIKE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3LINESTRIKE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 8
+ },
+ {
+  "name": "CDL3OUTSIDE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3OUTSIDE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 3
+ },
+ {
+  "name": "CDL3STARSINSOUTH",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3STARSINSOUTH",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDL3WHITESOLDIERS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDL3WHITESOLDIERS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLABANDONEDBABY",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLABANDONEDBABY",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.3,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLADVANCEBLOCK",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLADVANCEBLOCK",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLBELTHOLD",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLBELTHOLD",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLBREAKAWAY",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLBREAKAWAY",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 14
+ },
+ {
+  "name": "CDLCLOSINGMARUBOZU",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLCLOSINGMARUBOZU",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLCONCEALBABYSWALL",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLCONCEALBABYSWALL",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 13
+ },
+ {
+  "name": "CDLCOUNTERATTACK",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLCOUNTERATTACK",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLDARKCLOUDCOVER",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLDARKCLOUDCOVER",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.5,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLDOJI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLDOJI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLDOJISTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLDOJISTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLDRAGONFLYDOJI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLDRAGONFLYDOJI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLENGULFING",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLENGULFING",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 2
+ },
+ {
+  "name": "CDLEVENINGDOJISTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLEVENINGDOJISTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.3,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLEVENINGSTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLEVENINGSTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.3,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLGAPSIDESIDEWHITE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLGAPSIDESIDEWHITE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 7
+ },
+ {
+  "name": "CDLGRAVESTONEDOJI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLGRAVESTONEDOJI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLHAMMER",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHAMMER",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLHANGINGMAN",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHANGINGMAN",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLHARAMI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHARAMI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLHARAMICROSS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHARAMICROSS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLHIGHWAVE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHIGHWAVE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLHIKKAKE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHIKKAKE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 5
+ },
+ {
+  "name": "CDLHIKKAKEMOD",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHIKKAKEMOD",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLHOMINGPIGEON",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLHOMINGPIGEON",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLIDENTICAL3CROWS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLIDENTICAL3CROWS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLINNECK",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLINNECK",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLINVERTEDHAMMER",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLINVERTEDHAMMER",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLKICKING",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLKICKING",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLKICKINGBYLENGTH",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLKICKINGBYLENGTH",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLLADDERBOTTOM",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLLADDERBOTTOM",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 14
+ },
+ {
+  "name": "CDLLONGLEGGEDDOJI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLLONGLEGGEDDOJI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLLONGLINE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLLONGLINE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLMARUBOZU",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLMARUBOZU",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLMATCHINGLOW",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLMATCHINGLOW",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 6
+ },
+ {
+  "name": "CDLMATHOLD",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLMATHOLD",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.5,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 14
+ },
+ {
+  "name": "CDLMORNINGDOJISTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLMORNINGDOJISTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.3,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLMORNINGSTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLMORNINGSTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "penetration",
+    "default": 0.3,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLONNECK",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLONNECK",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLPIERCING",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLPIERCING",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLRICKSHAWMAN",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLRICKSHAWMAN",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLRISEFALL3METHODS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLRISEFALL3METHODS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 14
+ },
+ {
+  "name": "CDLSEPARATINGLINES",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSEPARATINGLINES",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLSHOOTINGSTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSHOOTINGSTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLSHORTLINE",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSHORTLINE",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLSPINNINGTOP",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSPINNINGTOP",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLSTALLEDPATTERN",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSTALLEDPATTERN",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLSTICKSANDWICH",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLSTICKSANDWICH",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 7
+ },
+ {
+  "name": "CDLTAKURI",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLTAKURI",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 10
+ },
+ {
+  "name": "CDLTASUKIGAP",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLTASUKIGAP",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 7
+ },
+ {
+  "name": "CDLTHRUSTING",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLTHRUSTING",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 11
+ },
+ {
+  "name": "CDLTRISTAR",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLTRISTAR",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLUNIQUE3RIVER",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLUNIQUE3RIVER",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLUPSIDEGAP2CROWS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLUPSIDEGAP2CROWS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 12
+ },
+ {
+  "name": "CDLXSIDEGAP3METHODS",
+  "group": "Pattern Recognition",
+  "groupKo": "캔들패턴",
+  "labelKo": "CDLXSIDEGAP3METHODS",
+  "inputs": [
+   "open",
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 2
+ },
+ {
+  "name": "CEIL",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "CEIL",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "CMO",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "챈드 모멘텀 오실레이터",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "CORREL",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "상관계수",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "COS",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "COS",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "COSH",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "COSH",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "DEMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "이중지수이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 58
+ },
+ {
+  "name": "DIV",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "DIV",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "DX",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "DX",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "EMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "지수이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "EXP",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "EXP",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "FLOOR",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "FLOOR",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "HT_DCPERIOD",
+  "group": "Cycle Indicators",
+  "groupKo": "사이클",
+  "labelKo": "힐베르트 지배주기",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 32
+ },
+ {
+  "name": "HT_DCPHASE",
+  "group": "Cycle Indicators",
+  "groupKo": "사이클",
+  "labelKo": "힐베르트 지배위상",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 63
+ },
+ {
+  "name": "HT_PHASOR",
+  "group": "Cycle Indicators",
+  "groupKo": "사이클",
+  "labelKo": "힐베르트 페이저",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "inphase",
+   "quadrature"
+  ],
+  "integerOutput": false,
+  "lookback": 32
+ },
+ {
+  "name": "HT_SINE",
+  "group": "Cycle Indicators",
+  "groupKo": "사이클",
+  "labelKo": "힐베르트 사인",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "sine",
+   "leadsine"
+  ],
+  "integerOutput": false,
+  "lookback": 63
+ },
+ {
+  "name": "HT_TRENDLINE",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "힐베르트 추세선",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 63
+ },
+ {
+  "name": "HT_TRENDMODE",
+  "group": "Cycle Indicators",
+  "groupKo": "사이클",
+  "labelKo": "힐베르트 추세/사이클 판정",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 63
+ },
+ {
+  "name": "IMI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "장중모멘텀지수",
+  "inputs": [
+   "open",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "KAMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "적응형이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 30
+ },
+ {
+  "name": "LINEARREG",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "선형회귀",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "LINEARREG_ANGLE",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "선형회귀 각도",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "LINEARREG_INTERCEPT",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "선형회귀 절편",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "LINEARREG_SLOPE",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "선형회귀 기울기",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "LN",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "LN",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "LOG10",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "LOG10",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "MA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "이동평균 (종류 지정)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   },
+   {
+    "name": "matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "MACD",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "MACD",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastperiod",
+    "default": 12,
+    "type": "int"
+   },
+   {
+    "name": "slowperiod",
+    "default": 26,
+    "type": "int"
+   },
+   {
+    "name": "signalperiod",
+    "default": 9,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "macd",
+   "macdsignal",
+   "macdhist"
+  ],
+  "integerOutput": false,
+  "lookback": 33
+ },
+ {
+  "name": "MACDEXT",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "MACD (MA 지정)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastperiod",
+    "default": 12,
+    "type": "int"
+   },
+   {
+    "name": "fastmatype",
+    "default": 0,
+    "type": "int"
+   },
+   {
+    "name": "slowperiod",
+    "default": 26,
+    "type": "int"
+   },
+   {
+    "name": "slowmatype",
+    "default": 0,
+    "type": "int"
+   },
+   {
+    "name": "signalperiod",
+    "default": 9,
+    "type": "int"
+   },
+   {
+    "name": "signalmatype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "macd",
+   "macdsignal",
+   "macdhist"
+  ],
+  "integerOutput": false,
+  "lookback": 33
+ },
+ {
+  "name": "MACDFIX",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "MACD (12/26 고정)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "signalperiod",
+    "default": 9,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "macd",
+   "macdsignal",
+   "macdhist"
+  ],
+  "integerOutput": false,
+  "lookback": 33
+ },
+ {
+  "name": "MAMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "MESA 적응형이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastlimit",
+    "default": 0.5,
+    "type": "float"
+   },
+   {
+    "name": "slowlimit",
+    "default": 0.05,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "mama",
+   "fama"
+  ],
+  "integerOutput": false,
+  "lookback": 32
+ },
+ {
+  "name": "MAX",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최대",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "MAXINDEX",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최대 위치",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 29
+ },
+ {
+  "name": "MEDPRICE",
+  "group": "Price Transform",
+  "groupKo": "가격변환",
+  "labelKo": "중간가",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "MFI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "자금흐름지수",
+  "inputs": [
+   "high",
+   "low",
+   "close",
+   "volume"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "MIDPOINT",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "중간값",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "MIDPRICE",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "중간가격",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "MIN",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최소",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "MININDEX",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최소 위치",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "integer"
+  ],
+  "integerOutput": true,
+  "lookback": 29
+ },
+ {
+  "name": "MINMAX",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최소/최대",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "min",
+   "max"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "MINMAXINDEX",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "최소/최대 위치",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "minidx",
+   "maxidx"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "MINUS_DI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "-DI",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "MINUS_DM",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "-DM",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "MOM",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "모멘텀",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 10
+ },
+ {
+  "name": "MULT",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "MULT",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "NATR",
+  "group": "Volatility Indicators",
+  "groupKo": "변동성",
+  "labelKo": "정규화 ATR",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "OBV",
+  "group": "Volume Indicators",
+  "groupKo": "거래량",
+  "labelKo": "OBV",
+  "inputs": [
+   "close",
+   "volume"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "PLUS_DI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "+DI",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "PLUS_DM",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "+DM",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "PPO",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "가격 오실레이터 (%)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastperiod",
+    "default": 12,
+    "type": "int"
+   },
+   {
+    "name": "slowperiod",
+    "default": 26,
+    "type": "int"
+   },
+   {
+    "name": "matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 25
+ },
+ {
+  "name": "ROC",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "변화율",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 10
+ },
+ {
+  "name": "ROCP",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "변화율 (비율)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 10
+ },
+ {
+  "name": "ROCR",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "변화율 (배수)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 10
+ },
+ {
+  "name": "ROCR100",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "변화율 (배수x100)",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 10,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 10
+ },
+ {
+  "name": "RSI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "상대강도지수",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 14
+ },
+ {
+  "name": "SAR",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "파라볼릭 SAR",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "acceleration",
+    "default": 0.02,
+    "type": "float"
+   },
+   {
+    "name": "maximum",
+    "default": 0.2,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 1
+ },
+ {
+  "name": "SAREXT",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "파라볼릭 SAR (확장)",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [
+   {
+    "name": "startvalue",
+    "default": 0.0,
+    "type": "float"
+   },
+   {
+    "name": "offsetonreverse",
+    "default": 0.0,
+    "type": "float"
+   },
+   {
+    "name": "accelerationinitlong",
+    "default": 0.02,
+    "type": "float"
+   },
+   {
+    "name": "accelerationlong",
+    "default": 0.02,
+    "type": "float"
+   },
+   {
+    "name": "accelerationmaxlong",
+    "default": 0.2,
+    "type": "float"
+   },
+   {
+    "name": "accelerationinitshort",
+    "default": 0.02,
+    "type": "float"
+   },
+   {
+    "name": "accelerationshort",
+    "default": 0.02,
+    "type": "float"
+   },
+   {
+    "name": "accelerationmaxshort",
+    "default": 0.2,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 1
+ },
+ {
+  "name": "SIN",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "SIN",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "SINH",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "SINH",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "SMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "단순이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "SQRT",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "SQRT",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "STDDEV",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "표준편차",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "nbdev",
+    "default": 1.0,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 4
+ },
+ {
+  "name": "STOCH",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "스토캐스틱 (느림)",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastk_period",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "slowk_period",
+    "default": 3,
+    "type": "int"
+   },
+   {
+    "name": "slowk_matype",
+    "default": 0,
+    "type": "int"
+   },
+   {
+    "name": "slowd_period",
+    "default": 3,
+    "type": "int"
+   },
+   {
+    "name": "slowd_matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "slowk",
+   "slowd"
+  ],
+  "integerOutput": false,
+  "lookback": 8
+ },
+ {
+  "name": "STOCHF",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "스토캐스틱 (빠름)",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "fastk_period",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "fastd_period",
+    "default": 3,
+    "type": "int"
+   },
+   {
+    "name": "fastd_matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "fastk",
+   "fastd"
+  ],
+  "integerOutput": false,
+  "lookback": 6
+ },
+ {
+  "name": "STOCHRSI",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "스토캐스틱 RSI",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   },
+   {
+    "name": "fastk_period",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "fastd_period",
+    "default": 3,
+    "type": "int"
+   },
+   {
+    "name": "fastd_matype",
+    "default": 0,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "fastk",
+   "fastd"
+  ],
+  "integerOutput": false,
+  "lookback": 20
+ },
+ {
+  "name": "SUB",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "SUB",
+  "inputs": [
+   "high",
+   "low"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "SUM",
+  "group": "Math Operators",
+  "groupKo": "수학 연산",
+  "labelKo": "합",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "T3",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "T3 이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "vfactor",
+    "default": 0.7,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 24
+ },
+ {
+  "name": "TAN",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "TAN",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "TANH",
+  "group": "Math Transform",
+  "groupKo": "수학 함수",
+  "labelKo": "TANH",
+  "inputs": [
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "TEMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "삼중지수이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 87
+ },
+ {
+  "name": "TRANGE",
+  "group": "Volatility Indicators",
+  "groupKo": "변동성",
+  "labelKo": "트루레인지",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 1
+ },
+ {
+  "name": "TRIMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "삼각이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ },
+ {
+  "name": "TRIX",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "TRIX",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 88
+ },
+ {
+  "name": "TSF",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "시계열예측",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "TYPPRICE",
+  "group": "Price Transform",
+  "groupKo": "가격변환",
+  "labelKo": "대표가",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "ULTOSC",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "얼티밋 오실레이터",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod1",
+    "default": 7,
+    "type": "int"
+   },
+   {
+    "name": "timeperiod2",
+    "default": 14,
+    "type": "int"
+   },
+   {
+    "name": "timeperiod3",
+    "default": 28,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 28
+ },
+ {
+  "name": "VAR",
+  "group": "Statistic Functions",
+  "groupKo": "통계",
+  "labelKo": "분산",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 5,
+    "type": "int"
+   },
+   {
+    "name": "nbdev",
+    "default": 1.0,
+    "type": "float"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 4
+ },
+ {
+  "name": "WCLPRICE",
+  "group": "Price Transform",
+  "groupKo": "가격변환",
+  "labelKo": "가중종가",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 0
+ },
+ {
+  "name": "WILLR",
+  "group": "Momentum Indicators",
+  "groupKo": "모멘텀",
+  "labelKo": "윌리엄스 %R",
+  "inputs": [
+   "high",
+   "low",
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 14,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 13
+ },
+ {
+  "name": "WMA",
+  "group": "Overlap Studies",
+  "groupKo": "이동평균·밴드",
+  "labelKo": "가중이동평균",
+  "inputs": [
+   "close"
+  ],
+  "params": [
+   {
+    "name": "timeperiod",
+    "default": 30,
+    "type": "int"
+   }
+  ],
+  "outputs": [
+   "real"
+  ],
+  "integerOutput": false,
+  "lookback": 29
+ }
+]
